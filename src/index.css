@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f0f0f0;
+  color: #222;
+}
+
+.dark {
+  background: #111;
+  color: #eee;
+}
+
+.header {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  background: #4caf50;
+  color: white;
+}
+
+
+.container {
+  padding: 20px;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: black;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.dark .card {
+  background: #222;
+  color: white;
+}
+
+.detail {
+  text-align: center;
+  padding: 20px;
+}
